@@ -53,3 +53,6 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Ergebnisse und Zwischenstände bleiben lokal
+output/
